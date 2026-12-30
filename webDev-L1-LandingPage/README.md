@@ -19,17 +19,17 @@ easy, affordable and comfortable travel services.
 ## Project Files
 - index.html
 - style.css
-- image.png
+- hero.png
 
 ## Internship
 Oasis Infobyte - Web Development Internship
 
 ## Task
-Level 1 - Landing Page
+Level 1 - Task 1 - Landing Page
 
 ## How to Run
 1. Download the project files.
 2. Open index.html in a web browser.
 
 ## Author
-Pranay
+Jigiri Pranay Kumar
